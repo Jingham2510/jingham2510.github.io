@@ -68,15 +68,20 @@
 									<h3>My Work</h3>
                                     <p>For a list of my publications, please click <a href="pubs.html">here</a>. 
                                     <h4>Current Projects</h4>
-									<p>I am currently investigating methodologies for autonomous earthmoving using a manipulator robot.</p>
+									<p>I am currently investigating high quality perception of granular media for autonmous interaction.
+										This is part of a larger body of work revolving around autonomous earthmoving.
+									</p>
 
 									<div class="features">
 										<article>
 											<a href="https://github.com/Jingham2510/trl-terrain-modelling/" class="image"><img src="images/opt-running.gif" alt="A gif of an earthmoving trajectory being modelled and optimised" /></a>
                                             <div class="inner">
 												<h4>Low fidelity deformation modelling and trajectory optimisation</h4>
-												<p>Once a desired terrain has been generated, can you efficiently check whether a robotic trajectory will produce the desired outcome? If not, how do you get closer to the target? This work uses 
-													<a href="https://arxiv.org/pdf/1604.00772">CMA-ES</a> and a cellular-based deformation model to do exactly that. Currently I am investigating how low-fidelity (efficient) a model can be before it is no longer useful</p>
+												<p>Once a desired terrain has been generated, can you efficiently check whether a robotic trajectory will produce the desired outcome? 
+													If not, how do you get closer to the target? This work uses 
+													<a href="https://arxiv.org/pdf/1604.00772">CMA-ES</a> and a cellular-based deformation model to do exactly that. 
+													Currently I am investigating how low-fidelity (efficient) a model can be before it is no longer provides valuable insight.
+												</p>
 											</div>
 										</article>
 									</div>
@@ -86,8 +91,13 @@
 										<article>
 											<a href="https://github.com/Jingham2510/heightmap-generator" class="image"><img src="images/flood.gif" alt="A gif of a circle being flood filled" /></a>
                                             <div class="inner">
-												<h4>Investigating deformation generation and creation</h4>
-												<p>How do you tell a robot where to manipulate soil? This project is looking at ways of creating deformed geometery and communicating this to a robot. The GIF shows a way to detect deformation shapes!</p>
+												<h4>Autonomous deformation trajectory generation</h4>
+												<p>
+													When you know what you want your terrain to look like, the next step is
+													generating a set of waypoints, or trajectory markers that the robot should follow to create the desired terrain.
+													Their are many different ways to generate trajectories, so this work is looking at which produce the closest terrain to the target terrain.
+													As well, a CLI has been created which allows a user to generate desired terrains.
+												</p>
 											</div>
 										</article>
 									</div>
@@ -97,7 +107,10 @@
 											<a href="https://github.com/Jingham2510/trl_cam_subsystem" class="image"><img src="images/draw_circle.gif" alt="A circular trench being drawn in a sandpit as measured by depth cameras"></a>
 											<div class="inner">
 												<h4>Sensing the terrain</h4>
-												<p>Measuring terrain accurately is a non-trivial task. I am currently developing tools that allow for real-time assesment of deformations being made in soil.</p>
+												<p>Measuring terrain accurately is a non-trivial task. 
+													I am currently developing tools that allow for real-time assesment of deformations being made in soil.
+													By using Kalman filtering techniques, we can produce maps containing the most likely geometric soil state.
+											</p>
 											</div>
 										</article>
 									</div>
@@ -107,7 +120,8 @@
 											<a href="https://github.com/Jingham2510/rustbot_cntrl" class="image"><img src="images/REL_Lab.jpg" alt="A photograph of the Terra-Robotics Laboratory, where the robot is interacting with sand" /></a>
                                             <div class="inner">
 												<h4>Developing autonomous earth-moving methodologies</h4>
-												<p>A Rust based controlled controls the robot! Now I am investigating methods for creating desired terrain from an arbritrary starting point.</p>
+												<p>I have developed a full-stack custom Rust-based solution for fully controlling the robot.
+												</p>
 											</div>
 										</article>
 									</div>
